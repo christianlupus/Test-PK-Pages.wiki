@@ -1,1 +1,0 @@
-1.  Redirect [How to update](How_to_update "wikilink")
