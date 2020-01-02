@@ -1,3 +1,8 @@
+---
+title: How to update
+permalink: /How_to_update/
+---
+
 Updating PartKeepr to a never version:
 
   - Create a database backup of your PartKeepr installation
@@ -24,8 +29,5 @@ Updating PartKeepr to a never version:
     installation. It will automatically be parsed by the setup. Remove
     it after setup is complete, as the new config file is in
     `app/config/parameters.php`
-  - Remove all existing cronjobs---
-title: How to update
-permalink: /How_to_update/
----
+  - Remove all existing cronjobs
 
