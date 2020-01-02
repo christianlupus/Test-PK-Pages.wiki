@@ -5,7 +5,7 @@ me.**
 ## General Information
 
   - [Getting Started](Getting_Started "wikilink")
-  - [How to Update](How_to_Update "wikilink")
+  - [How to Update](How_to_update "wikilink")
   - [How to Debug](How_to_Debug "wikilink")
   - [Running PartKeepr from GIT](Running_PartKeepr_from_GIT "wikilink")
   - [FAQ](FAQ "wikilink")
