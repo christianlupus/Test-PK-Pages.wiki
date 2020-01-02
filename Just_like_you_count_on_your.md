@@ -111,4 +111,8 @@ chosen lifestyle induces.
 
 Additional circumstances to generally be investigated during my
 following posts contain transport demands, national and fun desires,
-health-related requirements, surroundings and quality of lifestyle.
+health-related requirements, surroundings and quality of lifestyle.---
+title: Just like you count on your
+permalink: /Just_like_you_count_on_your/
+---
+

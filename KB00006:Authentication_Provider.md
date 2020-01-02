@@ -33,4 +33,8 @@ clients.
 
 # Further reading
 
-[Category:Knowledge Base](Category:Knowledge_Base "wikilink")
+[Category:Knowledge Base](Category:Knowledge_Base "wikilink")---
+title: KB00006:Authentication Provider
+permalink: /KB00006:Authentication_Provider/
+---
+

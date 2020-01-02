@@ -26,4 +26,8 @@ For configuration of PHP on nginx, please refer to the [NGINX PHP
 FastCGI
 Example](https://www.nginx.com/resources/wiki/start/topics/examples/phpfcgi/)
 
-[Category:Knowledge Base](Category:Knowledge_Base "wikilink")
+[Category:Knowledge Base](Category:Knowledge_Base "wikilink")---
+title: KB00001:PHP Module
+permalink: /KB00001:PHP_Module/
+---
+

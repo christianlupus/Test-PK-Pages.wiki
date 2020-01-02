@@ -95,4 +95,8 @@ e.g. if you need a 6 digit wide 0 padded id, use \!\!id,%06d\!\!.
 </tbody>
 </table>
 
-[Category:Printing](Category:Printing "wikilink")
+[Category:Printing](Category:Printing "wikilink")---
+title: Printing Text Definitions
+permalink: /Printing_Text_Definitions/
+---
+

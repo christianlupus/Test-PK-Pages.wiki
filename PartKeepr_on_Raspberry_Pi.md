@@ -33,4 +33,8 @@ In order to achieve best performance, you should ensure that:
   - Using a fast SD card (Class 10 or better)
 
 Loading a page with 50 parts takes about 3-4 seconds. Without opcache
-and APC, load times for a page with 50 parts takes about 9 seconds.
+and APC, load times for a page with 50 parts takes about 9 seconds.---
+title: PartKeepr on Raspberry Pi
+permalink: /PartKeepr_on_Raspberry_Pi/
+---
+

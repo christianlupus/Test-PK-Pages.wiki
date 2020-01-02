@@ -23,4 +23,8 @@ need to order or if you have everything in stock.
     others
   - Display compatible parts if not in stock (non-automatic mode)
 
-[Category:Manual](Category:Manual "wikilink")
+[Category:Manual](Category:Manual "wikilink")---
+title: Project
+permalink: /Project/
+---
+

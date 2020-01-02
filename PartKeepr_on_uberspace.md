@@ -107,4 +107,8 @@ src/backend/PartKeepr/Setup/Setup.php:
 
 with:
 
-    $classLoader = new ClassLoader('Symfony');
+    $classLoader = new ClassLoader('Symfony');---
+title: PartKeepr on uberspace
+permalink: /PartKeepr_on_uberspace/
+---
+

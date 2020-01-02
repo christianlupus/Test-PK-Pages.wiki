@@ -1,3 +1,7 @@
 PartKeepr supports barcode scanning.
 
-<splist/>
+<splist/>---
+title: Barcode Scanning
+permalink: /Barcode_Scanning/
+---
+

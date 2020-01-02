@@ -29,4 +29,8 @@ the required I/O performance.
         annotations:
             cache: "app.doctrine.apc_cache"
 
-Save the file and re-run setup.
+Save the file and re-run setup.---
+title: APC Metadata Caching
+permalink: /APC_Metadata_Caching/
+---
+

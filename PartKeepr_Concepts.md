@@ -49,4 +49,8 @@ With a little bit of imagination, PartKeeepr can also be used to manage
 loaning items, and to manage items wanted/lost, for example follow the
 link to see how the [Shanghai Xinchejian
 hackerspace](http://wiki.xinchejian.com/wiki/Parts_and_Tools_inventory,_items_for_loan,_swap_and_sale)
-are doing these things.
+are doing these things.---
+title: PartKeepr Concepts
+permalink: /PartKeepr_Concepts/
+---
+

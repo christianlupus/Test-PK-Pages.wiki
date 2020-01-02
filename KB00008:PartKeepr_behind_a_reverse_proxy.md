@@ -41,11 +41,15 @@ configure your external url as well. Note the proper indentation\!
                 - 'https://www.example.org/parts/'
 
 Now re-run setup or [re-generate your
-environment](Developers/Re-generating_the_environment "wikilink") and
+environment](Developers_Re-generating_the_environment "wikilink") and
 you should see that the generated URLs in the PartKeepr frontend all
 begin with the url you've set.
 
 It is important to note that this only works in the **production**
 environment - it will not work in the **dev** environment\!
 
-[Category:Knowledge Base](Category:Knowledge_Base "wikilink")
+[Category:Knowledge Base](Category:Knowledge_Base "wikilink")---
+title: KB00008:PartKeepr behind a reverse proxy
+permalink: /KB00008:PartKeepr_behind_a_reverse_proxy/
+---
+

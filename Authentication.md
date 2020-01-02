@@ -39,4 +39,8 @@ conjunction with HTTP Basic.
 To configure this provider, set the authentication provider within your
 **app/config/parameters.php** file:
 
-    $container->setParameter('authentication_provider', 'PartKeepr.Auth.HTTPBasicAuthenticationProvider');
+    $container->setParameter('authentication_provider', 'PartKeepr.Auth.HTTPBasicAuthenticationProvider');---
+title: Authentication
+permalink: /Authentication/
+---
+

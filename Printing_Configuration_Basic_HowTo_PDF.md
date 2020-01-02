@@ -56,4 +56,8 @@ Now lets start and test if everything is working as expected.
     target. As Target you should choose "Download as file" now.
   - Pressing print should retrun you your first printed pdf file.
 
-[Category:Printing](Category:Printing "wikilink")
+[Category:Printing](Category:Printing "wikilink")---
+title: Printing Configuration Basic HowTo PDF
+permalink: /Printing_Configuration_Basic_HowTo_PDF/
+---
+

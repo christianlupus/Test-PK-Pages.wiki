@@ -55,4 +55,8 @@ Definitions](Printing_Text_Definitions "wikilink"). The codewords are
 surrounded by \!\!. Example: \!\!id\!\! will be replaced by the id of a
 part if parts are rendered.
 
-[Category:Printing](Category:Printing "wikilink")
+[Category:Printing](Category:Printing "wikilink")---
+title: Printing Advanced PDF Cofiguration
+permalink: /Printing_Advanced_PDF_Cofiguration/
+---
+

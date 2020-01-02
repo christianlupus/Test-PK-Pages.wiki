@@ -40,4 +40,8 @@ A simple touch app which support the following features:
   - Query parts by name
   - Display part data
   - Add and remove stock
-  - Display parts within a storage location
+  - Display parts within a storage location---
+title: Roadmap
+permalink: /Roadmap/
+---
+

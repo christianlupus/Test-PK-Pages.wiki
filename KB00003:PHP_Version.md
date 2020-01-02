@@ -16,4 +16,8 @@ PHP 5.6](https://launchpad.net/~ondrej/+archive/ubuntu/php5-5.6).
 
 Use the [dotdeb](https://www.dotdeb.org/instructions/) packages.
 
-[Category:Knowledge Base](Category:Knowledge_Base "wikilink")
+[Category:Knowledge Base](Category:Knowledge_Base "wikilink")---
+title: KB00003:PHP Version
+permalink: /KB00003:PHP_Version/
+---
+

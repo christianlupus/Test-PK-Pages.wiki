@@ -37,4 +37,8 @@ tcpdf/config/tcpdf_config.php ensure the following line
 is set (search for the K_TCPDF_CALLS_IN_HTML and replace the true by
 false).
 
-[Category:Printing](Category:Printing "wikilink")
+[Category:Printing](Category:Printing "wikilink")---
+title: Printing Basic Installation
+permalink: /Printing_Basic_Installation/
+---
+

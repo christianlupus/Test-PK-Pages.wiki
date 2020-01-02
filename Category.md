@@ -14,4 +14,8 @@ could look like this:
           - Potentiometers
       - Capacitors
           - Ceramic
-          - Plastic
+          - Plastic---
+title: Category
+permalink: /Category/
+---
+

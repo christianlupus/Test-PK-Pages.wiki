@@ -8,4 +8,8 @@ Extension](http://php.net/manual/en/json.installation.php) using:
 
     apt-get install php5-json
 
-[Category:Knowledge Base](Category:Knowledge_Base "wikilink")
+[Category:Knowledge Base](Category:Knowledge_Base "wikilink")---
+title: KB00002:JSON Functions
+permalink: /KB00002:JSON_Functions/
+---
+

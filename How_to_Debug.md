@@ -43,4 +43,8 @@ To inspect an individual request:
 "Howto_debug_chromium_1.jpg")
 
 ![Howto_debug_chromium_2.jpg](Howto_debug_chromium_2.jpg
-"Howto_debug_chromium_2.jpg")
+"Howto_debug_chromium_2.jpg")---
+title: How to Debug
+permalink: /How_to_Debug/
+---
+

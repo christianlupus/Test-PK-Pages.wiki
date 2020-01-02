@@ -39,4 +39,8 @@ without having to re-run setup manually. Note that you need to have
     php app/console doctrine:schema:update --force                # Updates the database schema
 
     phing                                                         # Builds all required files and warms up the cache
-    php app/console partkeepr:cron:run                            # Runs all crons
+    php app/console partkeepr:cron:run                            # Runs all crons---
+title: Running PartKeepr from GIT
+permalink: /Running_PartKeepr_from_GIT/
+---
+

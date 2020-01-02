@@ -121,4 +121,8 @@ details.
 If there are other issues not covered here, please use the [PartKeepr
 Community Support](https://www.partkeepr.org/support/).
 
-[Category:Knowledge Base](Category:Knowledge_Base "wikilink")
+[Category:Knowledge Base](Category:Knowledge_Base "wikilink")---
+title: KB00004:Symfony2 Requirements
+permalink: /KB00004:Symfony2_Requirements/
+---
+

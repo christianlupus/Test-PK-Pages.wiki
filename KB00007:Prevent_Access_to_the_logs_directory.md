@@ -24,4 +24,8 @@ and hosting providers, the PartKeepr team cannot provide free support.
 Please contact your provider on how to make the required webserver
 configurations or use the support forums of your web server project.
 
-[Category:Knowledge Base](Category:Knowledge_Base "wikilink")
+[Category:Knowledge Base](Category:Knowledge_Base "wikilink")---
+title: KB00007:Prevent Access to the logs directory
+permalink: /KB00007:Prevent_Access_to_the_logs_directory/
+---
+

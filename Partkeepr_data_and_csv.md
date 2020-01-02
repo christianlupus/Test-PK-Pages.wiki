@@ -143,4 +143,8 @@ report with a name and have the rows in reportpart also be removed.
 which then may make it possible to delete a part_id. Alternatively if
 you have a new part you could reuse the Part_Id although it may play
 havoc with pricing and distributors and manufacturers. Maybe best to
-move it to a category / location such as obsolete.
+move it to a category / location such as obsolete.---
+title: Partkeepr data and csv
+permalink: /Partkeepr_data_and_csv/
+---
+

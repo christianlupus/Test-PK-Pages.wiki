@@ -6,4 +6,8 @@ should be a system you like.
 For a start, you can simply create a storage location named "Hobby
 Room". If you want something more advanced (because you have many
 parts), you might wish to read our [FAQ
-Entry](FAQ#Storage_Locations "wikilink") regarding storage locations.
+Entry](FAQ#Storage_Locations "wikilink") regarding storage locations.---
+title: Storage Location
+permalink: /Storage_Location/
+---
+

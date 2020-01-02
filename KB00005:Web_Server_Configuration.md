@@ -120,4 +120,8 @@ PartKeepr sends a HTTP POST request to `setup/webserver-test`. Your
 webserver must be configured to serve the file
 `setup/tests/webservercheck.json`.
 
-[Category:Knowledge Base](Category:Knowledge_Base "wikilink")
+[Category:Knowledge Base](Category:Knowledge_Base "wikilink")---
+title: KB00005:Web Server Configuration
+permalink: /KB00005:Web_Server_Configuration/
+---
+

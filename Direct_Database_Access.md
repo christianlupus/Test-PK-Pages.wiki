@@ -53,4 +53,8 @@ EER Diagram to view it and you will be presented with the PartKeepr
 schema in graphical form. Each box represents a database table and each
 item in a box represents a column of that table. By hovering the mouse
 over various items, you can see tool tips about those items.
-Relationships between tables are shown with dashed lines.
+Relationships between tables are shown with dashed lines.---
+title: Direct Database Access
+permalink: /Direct_Database_Access/
+---
+

@@ -62,4 +62,8 @@ Just collecting, lets see which one will make it to the bug tracker
     prevents PartKeepr of actually doing so but for the user the
     category seem to be gone (until he pushes the refresh button... :-))
 
-To be continued... :-)
+To be continued... :-)---
+title: PartKeepr 0.1 issues
+permalink: /PartKeepr_0.1_issues/
+---
+

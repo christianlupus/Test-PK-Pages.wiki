@@ -79,4 +79,8 @@ from the vendor's websites.
 \== Step 5: Complete == ![Partkeepr-setup-5.png](Partkeepr-setup-5.png
 "Partkeepr-setup-5.png")
 
-Setup is now complete. Follow the instructions shown in the installer.
+Setup is now complete. Follow the instructions shown in the installer.---
+title: Installer
+permalink: /Installer/
+---
+

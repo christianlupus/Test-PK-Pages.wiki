@@ -5,7 +5,7 @@ me.**
 ## General Information
 
   - [Getting Started](Getting_Started "wikilink")
-  - [How to Update](How_to_update "wikilink")
+  - [How to Update](How_to_Update "wikilink")
   - [How to Debug](How_to_Debug "wikilink")
   - [Running PartKeepr from GIT](Running_PartKeepr_from_GIT "wikilink")
   - [FAQ](FAQ "wikilink")
@@ -36,4 +36,8 @@ me.**
 ## Developer Informations
 
   - [Developers](Developers "wikilink")
-  - [Direct Database Access](Direct_Database_Access "wikilink")
+  - [Direct Database Access](Direct_Database_Access "wikilink")---
+title: Main Page
+permalink: /Main_Page/
+---
+

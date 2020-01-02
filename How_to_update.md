@@ -24,4 +24,8 @@ Updating PartKeepr to a never version:
     installation. It will automatically be parsed by the setup. Remove
     it after setup is complete, as the new config file is in
     `app/config/parameters.php`
-  - Remove all existing cronjobs
+  - Remove all existing cronjobs---
+title: How to update
+permalink: /How_to_update/
+---
+

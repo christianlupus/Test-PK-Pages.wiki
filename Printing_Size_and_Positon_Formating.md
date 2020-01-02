@@ -20,4 +20,8 @@ value.
   - "-10" as x-Position will result in a position of 10 from the right
     side.
 
-[Category:Printing](Category:Printing "wikilink")
+[Category:Printing](Category:Printing "wikilink")---
+title: Printing Size and Positon Formating
+permalink: /Printing_Size_and_Positon_Formating/
+---
+

@@ -667,4 +667,8 @@ Exit nano with ctrl+x and save the file.
 In the web browser, click Submit to apply the settings and go to the
 PartKeepr login screen.
 
-From here, you can log in and begin using PartKeepr.
+From here, you can log in and begin using PartKeepr.---
+title: PartKeepr on Debian "Stretch"
+permalink: /PartKeepr_on_Debian_"Stretch"/
+---
+
