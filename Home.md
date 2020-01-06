@@ -1,3 +1,6 @@
+This is a draft version of the migration of the PartKeepr Wiki to github.
+Please feel free to browse and to send me your comments.
+
 Welcome to the PartKeepr Wiki. **Due to the heavy amount of spam,
 registrations are currently disabled. If you wish to contribute, contact
 me.**
