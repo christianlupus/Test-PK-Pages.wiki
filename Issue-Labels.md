@@ -54,6 +54,7 @@ The following tags/labels are not clearly defined and should either be defined o
 
 - meta: Used for issues not related to the code itself but the repo, the wiki, the programming standards and the like
 - help-requested: Used to indicate that an issue is seeking for help during setup, usage, etc. This might be better pushed to a forum than kept as an issue here on github.
+- good-first-issue: Used to indicate potential low hanging fruit
 - move-to-wiki: The issue is better located as a tip in the wiki than in the issues
 - complex-triage: The triage process is not trivial and another review should be done
-- security-issue: The issue is security relevant.
+- security-issue: The issue is security relevant. This should also have a priority of `Must Have`
