@@ -33,7 +33,7 @@ Jessie:
 	
 	<Directory /home/demo.partkeepr.org/PartKeepr/web/>
 	Require all granted
-			AllowOverride All
+		AllowOverride All
 	</Directory>
 	
 	## Logging
