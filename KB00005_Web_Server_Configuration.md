@@ -22,24 +22,30 @@ On Debian-Based systems, you can usually activate mod_rewrite using:
 Example config for `demo.partkeepr.org` running on Apache 2.4 on Debian
 Jessie:
 
-    <VirtualHost *:80>
-            ServerName demo.partkeepr.org
-
-            DocumentRoot /home/demo.partkeepr.org/PartKeepr/web/
-            AcceptPathInfo on
-
-            ErrorDocument 403 "<h1>Demo Site update in progress. Check back in a few minutes.</h1>"
-
-            <Directory /home/demo.partkeepr.org/PartKeepr/web/>
-            Require all granted
-                    AllowOverride All
-            </Directory>
-
-      ## Logging
-      ErrorLog "/var/log/apache2/demo.partkeepr.org_error.log"
-      ServerSignature Off
-      CustomLog "/var/log/apache2/demo.partkeepr.org_access.log" combined
-    </VirtualHost>
+```
+<VirtualHost *:80>
+	ServerName demo.partkeepr.org
+	
+	DocumentRoot /home/demo.partkeepr.org/PartKeepr/web/
+	AcceptPathInfo on
+	
+	ErrorDocument 403 "<h1>Demo Site update in progress. Check back in a few minutes.</h1>"
+	
+	<Directory /home/demo.partkeepr.org/PartKeepr/web/>
+	Require all granted
+			AllowOverride All
+	</Directory>
+	
+	## Logging
+	ErrorLog "/var/log/apache2/demo.partkeepr.org_error.log"
+	ServerSignature Off
+	CustomLog "/var/log/apache2/demo.partkeepr.org_access.log" combined
+	
+	## Increasing the timout in case the warming case phase in the setup times out
+	# FcgidIOTimeout 120
+	# FcgidBusyTimeout 300
+</VirtualHost>
+```
 
 # nginx
 
@@ -101,6 +107,9 @@ PartKeepr **web/** directory. If you have set your root directory to
         fastcgi_buffer_size 16k;
         fastcgi_buffers 4 16k;
     }
+    
+    ## Increasing the timout in case the warming case phase in the setup times out
+	#fastcgi_read_timeout 120; #or greater, depending.
 
     # Deny .ht* access
     location ~ /\.ht {
