@@ -9,7 +9,7 @@ for database handling and
 
 The ExtJS frontend communicates with the PHP backend using a
 [JSON-LD](http://json-ld.org/)-enabled [REST
-API](https://en.wikipedia.org/wiki/Representational_state_transfer). The
+API](https://en.wikipedia.org/wiki/Representational_state_transfer).
 
 Thanks to the [Dunglas Api
 Bundle](https://github.com/dunglas/DunglasApiBundle), a developer needs
